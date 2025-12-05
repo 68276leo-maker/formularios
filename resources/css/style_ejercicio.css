@@ -1,0 +1,108 @@
+:root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --primary: #2563eb;
+    --muted: #64748b;
+    --radius: 10px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, var(--bg), #eef2f7 80%);
+    font-family: system-ui, Inter, "Segoe UI", Roboto, Arial;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 480px;
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+}
+
+/* Títulos */
+h2 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+.lead {
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-size: 14px;
+}
+
+/* Campos */
+.fila {
+    margin-bottom: 14px;
+}
+
+.label-wrap {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #e6eef8;
+    background: #fff;
+    transition: border-color .12s, box-shadow .12s;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: rgba(37, 99, 235, 0.9);
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.06);
+    outline: none;
+}
+
+/* Validación automática */
+input:valid {
+    border: 2px solid green;
+}
+
+input:invalid {
+    border: 2px solid red;
+}
+
+.error-text {
+    color: #ef4444;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Botón */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, var(--primary), #3b82f6);
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.12);
+}

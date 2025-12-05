@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro para un Evento</title>
+
+    <!-- Conexiones solicitadas -->
+    <link rel="stylesheet" href="resources/css/style_ejercicio.css">
+    <script defer src="resources/js/validacion_ejercicio.js"></script>
+</head>
+<body>
+
+    <main class="form-card" role="main" aria-labelledby="form-title">
+        <header>
+            <h2 id="form-title">Registro para un Evento</h2>
+            <p class="lead">Completa el formulario para registrarte al evento</p>
+        </header>
+
+        <form id="formRegistro" novalidate>
+
+            <!-- Nombre -->
+            <div class="fila">
+                <label class="label-wrap">
+                    Nombre completo
+                    <input id="nombre" type="text" required placeholder="Tu nombre completo">
+                </label>
+                <div id="error-nombre" class="error-text"></div>
+            </div>
+
+            <!-- Email -->
+            <div class="fila">
+                <label class="label-wrap">
+                    Correo electrónico
+                    <input id="email" type="email" required placeholder="correo@ejemplo.com">
+                </label>
+                <div class="helper">Debe ser un correo válido.</div>
+                <div id="error-email" class="error-text"></div>
+            </div>
+
+            <!-- Teléfono -->
+            <div class="fila">
+                <label class="label-wrap">
+                    Teléfono (10 dígitos)
+                    <input id="telefono" type="tel" required pattern="[0-9]{10}" placeholder="5512345678">
+                </label>
+                <div id="error-telefono" class="error-text"></div>
+            </div>
+
+            <!-- Fecha de nacimiento -->
+            <div class="fila">
+                <label class="label-wrap">
+                    Fecha de nacimiento
+                    <input id="nacimiento" type="date" required>
+                </label>
+                <div id="error-nacimiento" class="error-text"></div>
+            </div>
+
+            <!-- Selección de país (dinámico) -->
+            <div class="fila">
+                <label class="label-wrap">
+                    País
+                    <select id="pais" required></select>
+                </label>
+                <div id="error-pais" class="error-text"></div>
+            </div>
+
+            <!-- Tipo de entrada: radio -->
+            <div class="fila">
+                <p class="label-wrap">Tipo de entrada</p>
+
+                <label><input type="radio" name="entrada" value="general" required> General</label><br>
+                <label><input type="radio" name="entrada" value="vip"> VIP</label><br>
+                <label><input type="radio" name="entrada" value="estudiante"> Estudiante</label>
+
+                <div id="error-entrada" class="error-text"></div>
+            </div>
+
+            <!-- Talleres: checkbox -->
+            <div class="fila">
+                <p class="label-wrap">Selecciona talleres (opcional)</p>
+
+                <label><input type="checkbox" name="talleres" value="frontend"> Frontend</label><br>
+                <label><input type="checkbox" name="talleres" value="backend"> Backend</label><br>
+                <label><input type="checkbox" name="talleres" value="IA"> Inteligencia Artificial</label>
+
+            </div>
+
+            <!-- Archivo identificación -->
+            <div class="fila">
+                <label class="label-wrap">
+                    Identificación (PDF o imagen)
+                    <input id="archivo" type="file" required accept=".pdf, image/*">
+                </label>
+                <div id="error-archivo" class="error-text"></div>
+            </div>
+
+            <!-- Comentarios -->
+            <div class="fila">
+                <label class="label-wrap">
+                    Comentarios adicionales
+                    <textarea id="comentarios" rows="3" maxlength="300" placeholder="Información adicional (opcional)"></textarea>
+                </label>
+            </div>
+
+            <!-- Botón -->
+            <div class="fila actions">
+                <button type="submit" class="btn-primary">Enviar Registro</button>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
